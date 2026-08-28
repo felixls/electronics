@@ -1,6 +1,10 @@
+
+
 # My hobby electronics projects
 
 Blog: http://sergiols.blogspot.com
+
+Included projects: `digital-power-supply`, `universal-battery-charger`, `usbtir`.
 
 ## Licence
 
